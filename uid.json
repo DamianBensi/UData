@@ -14,9 +14,9 @@
   {"nombre": "MELI", "id": "74790d499b529dce", "llave": "meli0626", "vto": "2026-12-13T21:00:00", "xurl": "LGFKIkAFMIODyskeaMnatMUZQgmToZEB55TXhD3zBNw=", "xu": "zscqgOOMMAJ+Tel2nff+xw==", "xp": "LjV11Dl4B+Bu1nxV5uYo5w=="},
 
   
-  {"nombre": "YESICA", "id": "b610da917934f822", "llave": "yesica2026", "vto": "2026-12-20T21:00:00", "xurl": "LGFKIkAFMIODyskeaMnatMUZQgmToZEB55TXhD3zBNw=", "xu": "Pc086Dm/N1yWplPysvE9xw==", "xp": "RdXga2/e1Vw7h4c9tWT8ZA=="},
-  {"nombre": "MIRIAM", "id": "ec02746a34c273a6", "llave": "miriam2026", "vto": "2026-12-14T21:00:00", "xurl": "LGFKIkAFMIODyskeaMnatMUZQgmToZEB55TXhD3zBNw=", "xu": "Pc086Dm/N1yWplPysvE9xw==", "xp": "RdXga2/e1Vw7h4c9tWT8ZA=="},
-  {"nombre": "LILI", "id": "baae1b4f81d94cd7", "llave": "lili2026", "vto": "2026-12-19T21:00:00", "xurl": "LGFKIkAFMIODyskeaMnatMUZQgmToZEB55TXhD3zBNw=", "xu": "Pc086Dm/N1yWplPysvE9xw==", "xp": "RdXga2/e1Vw7h4c9tWT8ZA=="},
+  {"nombre": "YESICA", "id": "b610da917934f822", "llave": "yesica2026", "vto": "2026-12-20T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "cOYTS/1AWxiLPmCt3EzEUg==", "xp": "BHuuEDR4uAuMmuvBRZicSg=="},
+  {"nombre": "MIRIAM", "id": "ec02746a34c273a6", "llave": "miriam2026", "vto": "2026-12-14T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "cOYTS/1AWxiLPmCt3EzEUg==", "xp": "BHuuEDR4uAuMmuvBRZicSg=="},
+  {"nombre": "LILI", "id": "baae1b4f81d94cd7", "llave": "lili2026", "vto": "2026-12-19T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "cOYTS/1AWxiLPmCt3EzEUg==", "xp": "BHuuEDR4uAuMmuvBRZicSg=="},
 
   {"nombre": "GRACIELA", "id": "8d6b26cc1d6a43b5", "llave": "8k2026", "vto": "2026-12-29T21:00:00", "xurl": "LGFKIkAFMIODyskeaMnatMUZQgmToZEB55TXhD3zBNw=", "xu": "zlSii0B8d7O1R6s3+tpt4Q==", "xp": "oK+RTUi6LZB4fI0oZc+fqg=="},
   {"nombre": "Walter Morello", "id": "2f3fc690ae9bb96c", "llave": "walter2026", "vto": "2026-12-22T21:00:00", "xurl": "LGFKIkAFMIODyskeaMnatMUZQgmToZEB55TXhD3zBNw=", "xu": "zlSii0B8d7O1R6s3+tpt4Q==", "xp": "oK+RTUi6LZB4fI0oZc+fqg=="},
@@ -45,6 +45,7 @@
   {"nombre": "SALA CUADRO", "id": "d7e4ad6f28027096_VENCIDO", "llave": "salacn_VENCIDO", "vto": "2026-08-07T21:00:00", "xurl": "", "xu": "", "xp": ""},
   {"nombre": "ANA CUELLO", "id": "eb1e2be37b40d5b6_VENCIDO", "llave": "cuello2026_VENCIDO", "vto": "2026-09-08T21:00:00", "xurl": "", "xu": "", "xp": ""},
 
+  {"nombre": "LILI", "id": "baae1b4f81d94cd7_BORRAR", "llave": "lili2026_BORRAR", "vto": "2026-12-19T21:00:00", "xurl": "LGFKIkAFMIODyskeaMnatMUZQgmToZEB55TXhD3zBNw=", "xu": "Pc086Dm/N1yWplPysvE9xw==", "xp": "RdXga2/e1Vw7h4c9tWT8ZA=="},
   {"nombre": "Tmama", "id": "996aa9c1489f0e15_BORRAR", "llave": "nancytv24_BORRAR", "vto": "2026-12-13T21:00:00", "xurl": "LGFKIkAFMIODyskeaMnatMUZQgmToZEB55TXhD3zBNw=", "xu": "MrWByDGw8RYQqj06fvyEUw==", "xp": "N8ywZ2gcT6VRc/8q8HFiBQ=="},
   {"nombre": "", "id": "BORRAR", "llave": "", "vto": ""}
 ]
