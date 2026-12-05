@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "arm64v8aUrl": "https://github.com/DamianBensi/UData/releases/download/UData/Universotv_b41126.apk",
-  "armeabiv7aUrl": "https://github.com/DamianBensi/UData/releases/download/UData/Universotv_b41126.apk",
-  "default": "https://github.com/DamianBensi/UData/releases/download/UData/Universotv_b41126.apk"
+  "versionCode": 18,
+  "arm64v8aUrl": "https://github.com/DamianBensi/UData/releases/download/UData/b41226.apk",
+  "armeabiv7aUrl": "https://github.com/DamianBensi/UData/releases/download/UData/b41226.apk",
+  "default": "https://github.com/DamianBensi/UData/releases/download/UData/b41226.apk"
 }
