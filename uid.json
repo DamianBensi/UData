@@ -15,7 +15,7 @@
 
   
   {"nombre": "YESICA", "id": "b610da917934f822", "llave": "yesica2026", "vto": "2026-12-20T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "cOYTS/1AWxiLPmCt3EzEUg==", "xp": "BHuuEDR4uAuMmuvBRZicSg=="},
-  {"nombre": "MIRIAM", "id": "ec02746a34c273a6", "llave": "miriam2026", "vto": "2026-12-14T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "cOYTS/1AWxiLPmCt3EzEUg==", "xp": "BHuuEDR4uAuMmuvBRZicSg=="},
+  {"nombre": "MIRIAM", "id": "ec02746a34c273a6", "llave": "miriam2026", "vto": "2027-01-14T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "cOYTS/1AWxiLPmCt3EzEUg==", "xp": "BHuuEDR4uAuMmuvBRZicSg=="},
   {"nombre": "LILI", "id": "baae1b4f81d94cd7", "llave": "lili2026", "vto": "2026-12-19T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "cOYTS/1AWxiLPmCt3EzEUg==", "xp": "BHuuEDR4uAuMmuvBRZicSg=="},
 
   {"nombre": "GRACIELA", "id": "8d6b26cc1d6a43b5", "llave": "8k2026", "vto": "2026-12-29T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "Pc086Dm/N1yWplPysvE9xw==", "xp": "keBR0HYR2U9vm7cLzcqMBw=="},
@@ -45,5 +45,6 @@
   {"nombre": "SALA CUADRO", "id": "d7e4ad6f28027096_VENCIDO", "llave": "salacn_VENCIDO", "vto": "2026-08-07T21:00:00", "xurl": "", "xu": "", "xp": ""},
   {"nombre": "ANA CUELLO", "id": "eb1e2be37b40d5b6_VENCIDO", "llave": "cuello2026_VENCIDO", "vto": "2026-09-08T21:00:00", "xurl": "", "xu": "", "xp": ""},
 
+  {"nombre": "MIRIAM", "id": "ec02746a34c273a6_BORRAR", "llave": "miriam2026_BORRAR", "vto": "2026-12-14T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "cOYTS/1AWxiLPmCt3EzEUg==", "xp": "BHuuEDR4uAuMmuvBRZicSg=="},
   {"nombre": "", "id": "BORRAR", "llave": "", "vto": ""}
 ]
