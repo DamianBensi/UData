@@ -14,7 +14,7 @@
   {"nombre": "MELI", "id": "74790d499b529dce", "llave": "meli0626", "vto": "2027-01-13T21:00:00", "xurl": "", "xu": "", "xp": ""},
 
   
-  {"nombre": "YESICA", "id": "b610da917934f822", "llave": "yesica2026", "vto": "2026-12-20T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "cOYTS/1AWxiLPmCt3EzEUg==", "xp": "BHuuEDR4uAuMmuvBRZicSg=="},
+  {"nombre": "YESICA", "id": "b610da917934f822", "llave": "yesica2026", "vto": "2027-01-21T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "cOYTS/1AWxiLPmCt3EzEUg==", "xp": "BHuuEDR4uAuMmuvBRZicSg=="},
   {"nombre": "MIRIAM", "id": "ec02746a34c273a6", "llave": "miriam2026", "vto": "2027-01-14T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "cOYTS/1AWxiLPmCt3EzEUg==", "xp": "BHuuEDR4uAuMmuvBRZicSg=="},
   {"nombre": "LILI", "id": "baae1b4f81d94cd7", "llave": "lili2026", "vto": "2026-12-19T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "cOYTS/1AWxiLPmCt3EzEUg==", "xp": "BHuuEDR4uAuMmuvBRZicSg=="},
 
@@ -26,10 +26,10 @@
   
   {"nombre": "TGraciela02", "id": "8a9fcfa3046f3d2c", "llave": "graciela02", "vto": "2026-12-29T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "Qy33UbfI2qxOJBjgXf76cg==", "xp": "/Hv7XhCOACjxITOO6maAXg=="},
   {"nombre": "HUGO VEGA", "id": "9005c66d12815012", "llave": "hugo0726", "vto": "2026-12-25T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "Qy33UbfI2qxOJBjgXf76cg==", "xp": "/Hv7XhCOACjxITOO6maAXg=="},
-  {"nombre": "MARISA ESTRELLA", "id": "c35430c1975e04a3", "llave": "marisa0126", "vto": "2026-12-19T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "Qy33UbfI2qxOJBjgXf76cg==", "xp": "/Hv7XhCOACjxITOO6maAXg=="},
+  {"nombre": "MARISA ESTRELLA", "id": "c35430c1975e04a3", "llave": "marisa0126", "vto": "2027-01-21T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "Qy33UbfI2qxOJBjgXf76cg==", "xp": "/Hv7XhCOACjxITOO6maAXg=="},
   {"nombre": "JUAN CARLOS", "id": "684cb06aba112a8e_VENCIDO", "llave": "juan2026_VENCIDO", "vto": "2026-11-08T21:00:00", "xurl": "", "xu": "", "xp": ""},
   
-  {"nombre": "MARIA ANTONIA T1", "id": "b20611ec753c6687", "llave": "mari26", "vto": "2026-12-21T21:00:00", "xurl": "", "xu": "", "xp": ""},
+  {"nombre": "MARIA ANTONIA T1", "id": "b20611ec753c6687", "llave": "mari26", "vto": "2027-01-21T21:00:00", "xurl": "", "xu": "", "xp": ""},
   {"nombre": "MARIA ANTONIA T2", "id": "c43e080e6761466b_VENCIDO", "llave": "mari26_VENCIDO", "vto": "2026-10-16T21:00:00", "xurl": "", "xu": "", "xp": ""},
   {"nombre": "MARIANA TORRES", "id": "a9bb70c63228ff38_VENCIDO", "llave": "mtorres26_VENCIDO", "vto": "2026-10-04T21:00:00", "xurl": "", "xu": "", "xp": ""},
   {"nombre": "MARIANA TORRES 2", "id": "bc67740c7667cdd0_VENCIDO", "llave": "mtorres26_VENCIDO", "vto": "2026-11-23T21:00:00", "xurl": "", "xu": "", "xp": ""},
@@ -45,6 +45,5 @@
   {"nombre": "SALA CUADRO", "id": "d7e4ad6f28027096_VENCIDO", "llave": "salacn_VENCIDO", "vto": "2026-08-07T21:00:00", "xurl": "", "xu": "", "xp": ""},
   {"nombre": "ANA CUELLO", "id": "eb1e2be37b40d5b6_VENCIDO", "llave": "cuello2026_VENCIDO", "vto": "2026-09-08T21:00:00", "xurl": "", "xu": "", "xp": ""},
 
-  {"nombre": "MIRIAM", "id": "ec02746a34c273a6_BORRAR", "llave": "miriam2026_BORRAR", "vto": "2026-12-14T21:00:00", "xurl": "vgwRK47tZr2Dbk1dAnNHcRzkOJYg8foLnBoMRz4/EuE=", "xu": "cOYTS/1AWxiLPmCt3EzEUg==", "xp": "BHuuEDR4uAuMmuvBRZicSg=="},
   {"nombre": "", "id": "BORRAR", "llave": "", "vto": ""}
 ]
